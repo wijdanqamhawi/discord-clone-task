@@ -1,0 +1,193 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: white;
+}
+
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #5865f2, #111827);
+}
+
+.auth-card {
+  width: 380px;
+  background: #1f2937;
+  padding: 35px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  text-align: center;
+}
+
+.auth-card h1 {
+  margin-bottom: 8px;
+}
+
+.auth-card p {
+  color: #cbd5e1;
+  margin-bottom: 25px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+.auth-card button {
+  width: 100%;
+  padding: 14px;
+  background: #5865f2;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.auth-card span {
+  display: block;
+  margin-top: 18px;
+  color: #93c5fd;
+  cursor: pointer;
+}
+
+.chat-layout {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: #1f2937;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar h2 {
+  color: #93c5fd;
+}
+
+.user {
+  color: #d1d5db;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.sidebar h3 {
+  margin-bottom: 12px;
+  color: #f9fafb;
+}
+
+.sidebar button {
+  padding: 13px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #374151;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.sidebar button.active {
+  background: #5865f2;
+}
+
+.logout {
+  margin-top: auto;
+  background: #ef4444 !important;
+  text-align: center !important;
+}
+
+.chat-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #111827;
+}
+
+.chat-main header {
+  padding: 22px 30px;
+  border-bottom: 1px solid #374151;
+  background: #182033;
+}
+
+.chat-main header h2 {
+  margin: 0;
+}
+
+.chat-main header p {
+  margin: 6px 0 0;
+  color: #9ca3af;
+}
+
+.messages {
+  flex: 1;
+  padding: 25px 30px;
+  overflow-y: auto;
+}
+
+.empty {
+  color: #9ca3af;
+}
+
+.message {
+  background: #1f2937;
+  padding: 14px 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.message div {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.message small {
+  color: #9ca3af;
+}
+
+.message p {
+  margin: 8px 0 0;
+}
+
+.message-input {
+  display: flex;
+  padding: 20px;
+  background: #182033;
+  border-top: 1px solid #374151;
+}
+
+.message-input input {
+  flex: 1;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+}
+
+.message-input button {
+  margin-left: 12px;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 10px;
+  background: #5865f2;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
